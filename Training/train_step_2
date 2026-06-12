@@ -1,0 +1,3 @@
+#!/bin/bash
+
+llamafactory-cli train full_sft_step2.yaml

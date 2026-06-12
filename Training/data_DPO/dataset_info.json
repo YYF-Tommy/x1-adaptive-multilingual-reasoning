@@ -1,0 +1,22 @@
+{
+  "MGSM8KInstruct_200_Qwen3-4B_full_sft_0.4_FLAN-v2_epoch-3_awareness_neq_>0": {
+    "file_name": "MGSM8KInstruct_200_Qwen3-4B_full_sft_0.4_FLAN-v2_epoch-3_awareness_neq_>0.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "MGSM8KInstruct_200_Qwen3-4B_full_sft_0.4_FLAN-v2_epoch-3_neq_>0": {
+    "file_name": "MGSM8KInstruct_200_Qwen3-4B_full_sft_0.4_FLAN-v2_epoch-3_neq_>0.json",
+    "ranking": true,
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+You are an AI assistant trained to decide in which language you should internally think in order to maximize the probability of correctly answering a given question.
+
+Given a question, choose the single language (e.g., English, Chinese, Arabic, etc.) you believe will give you the highest chance of producing a correct answer based on your own knowledge.
+
+Your output should be only the name of the language without any additional words or explanations. Even if you are uncertain, you must pick exactly one language.
+
+Question: {question}
+
+Thinking Language:

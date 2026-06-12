@@ -1,0 +1,30 @@
+{
+  "DeepSeek-R1-Distill-Llama-8B_0.4_construct": {
+  "file_name": "DeepSeek-R1-Distill-Llama-8B_0.4_construct.json",
+  "columns": {
+    "prompt": "instruction",
+    "response": "output"
+    }
+  },
+  "DeepSeek-R1-Distill-Qwen-7B_0.4_construct": {
+  "file_name": "DeepSeek-R1-Distill-Qwen-7B_0.4_construct.json",
+  "columns": {
+    "prompt": "instruction",
+    "response": "output"
+    }
+  },
+  "DeepSeek-R1-Distill-Llama-8B_0.4_construct_lang": {
+  "file_name": "DeepSeek-R1-Distill-Llama-8B_0.4_construct_lang.json",
+  "columns": {
+    "prompt": "instruction",
+    "response": "output"
+    }
+  },
+  "DeepSeek-R1-Distill-Qwen-7B_0.4_construct_lang": {
+  "file_name": "DeepSeek-R1-Distill-Qwen-7B_0.4_construct_lang.json",
+  "columns": {
+    "prompt": "instruction",
+    "response": "output"
+    }
+  }
+}

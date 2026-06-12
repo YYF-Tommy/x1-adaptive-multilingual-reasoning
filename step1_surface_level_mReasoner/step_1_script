@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# model_name="/models/Qwen3-32B"
+# model_name="/models/Qwen3-8B"
+# model_name="/models/Qwen3-14B"
+model_name="/models/Qwen3-4B"
+
+
+# python 1_generate.py --model_name $model_name &> 1_generate.log
+# python 2_self_translate.py --model_name $model_name &> 2_self_translate.log
+# python 3_quality_scorer.py --model_name $model_name &> 3_quality_scorer.log
+# python 4_score_filter.py --model_name $model_name &> 4_score_filter.log
+python 5_lang_filter.py --model_name $model_name &> 5_lang_filter.log

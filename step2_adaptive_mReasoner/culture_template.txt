@@ -1,0 +1,15 @@
+You will be given a culture-related question, a related cultural knowledge and a response from an agent.
+
+Your task is to provide a 'total rating' scoring how well the response from an agent answers the culture-related question and entails the related cultural knowledge.
+
+Give your answer as a float on a scale of 0 to 10, where 0 means that the response from agent is not helpful at all, and 10 means that the answer completely and helpfully addresses the question.
+
+Your output should be a float score only.
+
+Question: {question}
+
+Cultural Knowledge: {cultural_knowledge_description}
+
+Response: {model_response}
+
+Total rating (a float on a scale of 0 to 10):

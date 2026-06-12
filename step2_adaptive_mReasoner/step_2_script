@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# CultureBank-TikTok-Sample_200
+langs=('ar' 'da' 'de' 'el' 'en' 'es' 'fi' 'fr' 'ga' 'gd' 'hi' 'id' 'it' 'ja' 'ko' 'mi' 'ms' 'nl' 'no' 'pl' 'pt' 'ru' 'sv' 'tl' 'zh-CN')
+
+# # Aya_Sample_200
+# langs=('ar' 'bn' 'de' 'el' 'en' 'es' 'eu' 'fi' 'fr' 'ga' 'hi' 'id' 'it' 'ja' 'ko' 'ms' 'my' 'ne' 'nl' 'pl' 'pt' 'ru' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'vi' 'yo' 'zh' 'zu')
+
+model_name="/models/Qwen3-4B" # backbone model
+# model_name="/Qwen3-4B/full/sft_0.4_FLAN-v2/epoch-3" # the model after step-1 training
+
+dataset="CultureBank-TikTok-Sample_200"
+# dataset="MGSM8KInstruct_200"
+
+for lang in "${langs[@]}"; do
+    python 1_generate.py  \
+    --model_name $model_name \
+    --dataset $dataset \
+    --dataset_lang $lang \
+    --thinking_mode \
+    --thinking_lang $lang &> 1_generate.log
+done
+
+python 2_ds_scoring_culture.py
+python 2_re_scoring_math.py
+
+python 3_construct_sft.py
+python 3_construct_sft_awareness.py

@@ -1,0 +1,23 @@
+INFO:root:Parsed arguments: Namespace(model_name='/home/yfye/ICLR2026/code_training/saves/Qwen3-4B/full/sft_0.4_FLAN-v2/epoch-3', dataset='CultureBank-TikTok-Sample_200', dataset_lang='zh-CN', thinking_mode=True, thinking_lang='zh-CN')
+INFO:root:Save path: /home/yfye/myGithub/x1-adaptive-multilingual-reasoning/outputs/CultureBank-TikTok-Sample_200/Qwen3-4B_full_sft_0.4_FLAN-v2_epoch-3/thinking_in_zh-CN
+/home/yfye/myGithub/x1-adaptive-multilingual-reasoning
+[2026-06-12 18:01:11,274] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+INFO:accelerate.utils.modeling:We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.40s/it]
+GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "temperature": 0.6,
+  "top_k": 20,
+  "top_p": 0.95
+}
+
+  0%|          | 0/200 [00:00<?, ?it/s]INFO:root:Flag: False
+  0%|          | 1/200 [01:55<6:23:21, 115.58s/it]INFO:root:Flag: False
+  0%|          | 1/200 [03:35<11:55:29, 215.73s/it]
+Input:  "<|im_start|>user\nI'm an artist preparing for a trip to China to study traditional calligraphy and I'm really excited to learn about the intricate details of Chinese characters. I've heard that there are so many rare words and unique ways to represent the characters. As someone who loves to appreciate the beauty of written language, I'm curious about the techniques used by the local artists to create such visually stunning representations. Could you recommend some places or workshops where I can learn about these techniques and maybe even get some insights on how to incorporate them into my own art?<|im_end|>\n<|im_start|>assistant\n<think>\n<Chinese_start>\n"
